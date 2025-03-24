@@ -8,8 +8,8 @@
 2. [Objectifs du Projet]()
 3. [Technologies et Outils]()
 4. [Backlog du Projet]()
-- Phase 1 : Préparation
-- Phase 2 : Infrastructure et Provisionnement
-- Phase 3 : Conteneurisation et Orchestration
-- Phase 4 : CI/CD
-- Phase 5 : Monitoring et Sécurité
+4.1 Phase 1 : Préparation
+4.2 Phase 2 : Infrastructure et Provisionnement
+4.3 Phase 3 : Conteneurisation et Orchestration
+4.4 Phase 4 : CI/CD
+4.5 Phase 5 : Monitoring et Sécurité
