@@ -5,12 +5,12 @@
 ---
 
 ### Table des matières
-1. [Introduction](docs/introduction.md)
-2. [Objectifs du Projet](docs/objectifs.md)
-3. [Technologies et Outils](docs/technologies.md)
-4. [Backlog du Projet](docs/backlog.md)  
-   - [4.1 Préparation](docs/backlog-preparation.md)  
-   - [4.2 Infrastructure et Provisionnement](docs/backlog-infra.md)  
-   - [4.3 Conteneurisation et Orchestration](docs/backlog-k8s.md)  
-   - [4.4 CI/CD](docs/backlog-cicd.md)  
-   - [4.5 Monitoring et Sécurité](docs/backlog-securite.md)
+1. [Introduction](https://github.com/HaAymar/TFE-DevOps-Kubernetes/wiki/1.-Introduction)
+2. [Objectifs du Projet](https://github.com/HaAymar/TFE-DevOps-Kubernetes/wiki/2.-Objectifs du Projet)
+3. [Technologies et Outils](https://github.com/HaAymar/TFE-DevOps-Kubernetes/wiki/3.-Technologies et Outils)
+4. [Backlog du Projet](https://github.com/HaAymar/TFE-DevOps-Kubernetes/wiki/4.-Backlog du Projet)  
+   - [4.1 Préparation](https://github.com/HaAymar/TFE-DevOps-Kubernetes/wiki/4.-Backlog du Projet)  
+   - [4.2 Infrastructure et Provisionnement](https://github.com/HaAymar/TFE-DevOps-Kubernetes/wiki/4.-Backlog du Projet)  
+   - [4.3 Conteneurisation et Orchestration](https://github.com/HaAymar/TFE-DevOps-Kubernetes/wiki/4.-Backlog du Projet)  
+   - [4.4 CI/CD](https://github.com/HaAymar/TFE-DevOps-Kubernetes/wiki/4.-Backlog du Projet)  
+   - [4.5 Monitoring et Sécurité](https://github.com/HaAymar/TFE-DevOps-Kubernetes/wiki/4.-Backlog du Projet)
